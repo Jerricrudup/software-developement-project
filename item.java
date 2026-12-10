@@ -20,3 +20,32 @@ public class item {
     public int getHealthBonus() { return healthBonus; }
     public int getDefenseBonus() { return defenseBonus; }
 }
+
+/*
+
+LEX CODE
+
+public class Items {
+	
+	public final String name;
+	public final String imagePath;
+	
+	public Items(String name, String imagePath) {
+		this.name = name;
+		this.imagePath = imagePath;
+	}
+	
+	public String getName() {
+		return name;
+	}
+	
+	public String getImagePath() {
+		return imagePath;
+	}
+	
+	@Override
+	public String toString() {
+		return name;
+	}
+}
+*/

@@ -48,3 +48,56 @@ public class inventory {
         return total;
     }
 }
+
+/*
+
+LEX CODE
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Inventory {
+	private List<Items> items;
+	
+	public Inventory () {
+		this.items = new ArrayList<Items>();
+	}
+	
+	public void addItem (Items i) {
+		items.add(i);
+	}
+	
+	public void removeItem (Items i) {
+		items.remove(i);
+	}
+	
+	public List<Items> getItems() {
+		return items;
+	}
+	
+	public Items findItem(String itemName) {
+		for (Items i : items) {
+			if (i.name.equals(itemName)) {
+				return i;
+			}
+		}
+		return null;
+	}
+	public boolean hasItem(String itemName) {
+		for (Items i : items) {
+			if (i.name.equals(itemName)) {
+				return true;
+			}
+		}
+		return false;
+	}
+	
+	public void show() {
+		System.out.print("Inventory: ");
+		for (Items i : items) {
+			System.out.print(i.name + " ");
+		}
+		System.out.println();
+	}
+}
+*/

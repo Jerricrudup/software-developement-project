@@ -36,3 +36,34 @@ public int getDefense() {
     return Math.max(0, Math.min(100, BASE_DEFENSE + inventory.totalDefenseBonus()));
 }
 }
+
+
+/*
+
+LEX CODE
+
+public class Player {
+	
+	private String name;
+	private Rooms currentroom;
+	private Inventory inventory;
+	
+	public Player(String name) {
+		this.name = name;
+		this.inventory = new Inventory();
+	}
+	
+	public Rooms getCurrentRoom() {
+		return currentroom;
+	}
+	
+	public void setCurrentRoom (Rooms room) {
+		this.currentroom = room;
+	}
+	
+	public Inventory getInventory() {
+		return inventory;
+	}
+	
+}
+*/
